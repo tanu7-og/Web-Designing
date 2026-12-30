@@ -1,0 +1,140 @@
+<html>
+<head>
+    <title>Responsive Product Grid</title>
+    <style>
+        body {
+            font-family: Arial;
+            margin: 20px;
+        }
+        h2, h3 {
+            text-align: center;
+        }
+        .container {
+            display: flex;
+            gap: 15px;
+            border: 2px solid black;
+            padding: 20px;
+            margin-bottom: 30px;
+        }
+        .card {
+            text-align: center;
+            padding: 15px;
+            flex: 1;
+            box-shadow: 0 2px 8px lightgray;
+            border-radius: 8px;
+        }
+        .card img {
+            width: 100px;
+            height: 80px;
+        }
+        /* Desktop: 4 products */
+        .desktop {
+            flex-direction: row;
+        }
+        /* Tablet: 2 products */
+        .tablet {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+        }
+        /* Mobile: 1 product */
+        .mobile {
+            flex-direction: column;
+            width: 350px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+    </style>
+</head>
+<body>
+    <h2>Responsive Product Grid</h2>
+
+    <!-- Desktop Layout -->
+    <h3>Desktop View - 4 Products Per Row</h3>
+    <div class="container desktop">
+        <div class="card">
+            <img src="product1.jpg" alt="Product 1">
+            <h3>Product 1</h3>
+            <p>High-quality item with great features.</p>
+            <b>₹499</b>
+        </div>
+        <div class="card">
+            <img src="product2.jpg" alt="Product 2">
+            <h3>Product 2</h3>
+            <p>Durable and stylish for daily use.</p>
+            <b>₹799</b>
+        </div>
+        <div class="card">
+            <img src="product3.jpg" alt="Product 3">
+            <h3>Product 3</h3>
+            <p>Lightweight and comfortable.</p>
+            <b>₹1,299</b>
+        </div>
+        <div class="card">
+            <img src="product4.jpg" alt="Product 4">
+            <h3>Product 4</h3>
+            <p>Trendy design with premium quality.</p>
+            <b>₹999</b>
+        </div>
+    </div>
+
+    <!-- Tablet Layout -->
+    <h3>Tablet View - 2 Products Per Row</h3>
+    <div class="container tablet">
+        <div class="card">
+            <img src="product1.jpg" alt="Product 1">
+            <h3>Product 1</h3>
+            <p>High-quality item with great features.</p>
+            <b>₹499</b>
+        </div>
+        <div class="card">
+            <img src="product2.jpg" alt="Product 2">
+            <h3>Product 2</h3>
+            <p>Durable and stylish for daily use.</p>
+            <b>₹799</b>
+        </div>
+        <div class="card">
+            <img src="product3.jpg" alt="Product 3">
+            <h3>Product 3</h3>
+            <p>Lightweight and comfortable.</p>
+            <b>₹1,299</b>
+        </div>
+        <div class="card">
+            <img src="product4.jpg" alt="Product 4">
+            <h3>Product 4</h3>
+            <p>Trendy design with premium quality.</p>
+            <b>₹999</b>
+        </div>
+    </div>
+
+    <!-- Mobile Layout -->
+    <h3>Mobile View - 1 Product Per Row</h3>
+    <div class="container mobile">
+        <div class="card">
+            <img src="product1.jpg" alt="Product 1">
+            <h3>Product 1</h3>
+            <p>High-quality item with great features.</p>
+            <b>₹499</b>
+        </div>
+        <div class="card">
+            <img src="product2.jpg" alt="Product 2">
+            <h3>Product 2</h3>
+            <p>Durable and stylish for daily use.</p>
+            <b>₹799</b>
+        </div>
+        <div class="card">
+            <img src="product3.jpg" alt="Product 3">
+            <h3>Product 3</h3>
+            <p>Lightweight and comfortable.</p>
+            <b>₹1,299</b>
+        </div>
+        <div class="card">
+            <img src="product4.jpg" alt="Product 4">
+            <h3>Product 4</h3>
+            <p>Trendy design with premium quality.</p>
+            <b>₹999</b>
+        </div>
+    </div>
+
+    <h3>Tanu Giri 2026B01010654</h3>
+</body>
+</html>
